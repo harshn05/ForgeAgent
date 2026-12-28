@@ -1,0 +1,12 @@
+[project]
+name = "forgeagent"
+description = "Local-first autonomous software engineering agent powered by Ollama"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+forgeagent = "forgeagent.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
